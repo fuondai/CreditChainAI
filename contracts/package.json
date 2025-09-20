@@ -1,0 +1,24 @@
+{
+  "name": "creditchain-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for CreditChain AI",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:amoy": "npx hardhat run scripts/deploy.js --network polygon-amoy",
+    "verify": "npx hardhat verify --network polygon-amoy"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
+    "hardhat": "^2.17.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["blockchain", "smart-contracts", "consent-management"],
+  "author": "CreditChain AI Team",
+  "license": "MIT"
+}
